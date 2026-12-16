@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Federico Grandi's GitHub Stats, Rank: A+</title>
-        <desc id="descId">Total Stars Earned: 1593, Total Commits  : 8762, Total PRs: 733, Total Issues: 431, Contributed to (last year): 21</desc>
+        <desc id="descId">Total Stars Earned: 1593, Total Commits  : 8764, Total PRs: 733, Total Issues: 431, Contributed to (last year): 21</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 5.986242217372673;
+        stroke-dashoffset: 5.986108552204589;
       }
     }
   
